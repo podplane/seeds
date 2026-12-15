@@ -27,9 +27,7 @@ setup: ## Verify required tools and install git hooks when available
 		command -v shellcheck >/dev/null 2>&1 || { echo "shellcheck is required but not installed"; exit 1; }; \
 	fi
 	@if [ -d .git ]; then \
-		mkdir -p .git/hooks; \
-		printf '%s\n' '#!/usr/bin/env bash' 'set -eo pipefail' 'echo "Running pre-commit checks..."' 'make precommit' 'echo "Pre-commit checks passed."' > .git/hooks/pre-commit; \
-		chmod +x .git/hooks/pre-commit; \
+		ln -sf ../../scripts/git-hooks/pre-commit .git/hooks/pre-commit; \
 		echo "Installed .git/hooks/pre-commit"; \
 	else \
 		echo "Skipping git hook install (.git not found)."; \
