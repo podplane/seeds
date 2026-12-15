@@ -12,7 +12,7 @@ workflows:
         - 'actions/create-github-app-token@v2.2.2'
         - 'actions/setup-go@v5.6.0'
         - 'sigstore/cosign-installer@v3.9.1'
-        - 'softprops/action-gh-release@v2.6.2'
+        - 'softprops/action-gh-release@v3.0.5'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -39,8 +39,8 @@ dependencies:
         commit: 'sha1-398d4b0eeef1380460a10c8013a76f728fb906ac'
         owner_id: 71096353
         repo_id: 351211695
-    'softprops/action-gh-release@v2.6.2':
-        ref: 'v2.6.2'
-        commit: 'sha1-3bb12739c298aeb8a4eeaf626c5b8d85266b0e65'
+    'softprops/action-gh-release@v3.0.5':
+        ref: 'v3.0.5'
+        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
         owner_id: 2242
         repo_id: 204253808
